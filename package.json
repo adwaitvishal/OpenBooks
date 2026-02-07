@@ -1,0 +1,48 @@
+{
+  "name": "openbooks",
+  "version": "0.1.0",
+  "description": "Open-source accounting engine - correct, auditable, extensible",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:ui": "vitest --ui"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adwaitvishal/OpenBooks.git"
+  },
+  "keywords": [
+    "accounting",
+    "double-entry",
+    "bookkeeping",
+    "ledger",
+    "finance"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/adwaitvishal/OpenBooks/issues"
+  },
+  "homepage": "https://github.com/adwaitvishal/OpenBooks#readme",
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.2.1",
+    "@vitest/ui": "^4.0.18",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "blessed": "^0.1.81",
+    "express": "^5.2.1",
+    "zod": "^4.3.6"
+  }
+}
