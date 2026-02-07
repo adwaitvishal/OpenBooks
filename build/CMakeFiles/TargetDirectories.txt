@@ -1,0 +1,7 @@
+C:/Users/Admin/Projects/OpenBooks/OpenBooks/build/CMakeFiles/core.dir
+C:/Users/Admin/Projects/OpenBooks/OpenBooks/build/CMakeFiles/seeder_tool.dir
+C:/Users/Admin/Projects/OpenBooks/OpenBooks/build/CMakeFiles/openbooks_tui.dir
+C:/Users/Admin/Projects/OpenBooks/OpenBooks/build/CMakeFiles/accounting_tests.dir
+C:/Users/Admin/Projects/OpenBooks/OpenBooks/build/CMakeFiles/test.dir
+C:/Users/Admin/Projects/OpenBooks/OpenBooks/build/CMakeFiles/edit_cache.dir
+C:/Users/Admin/Projects/OpenBooks/OpenBooks/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,33 @@
+[ 71%] Built target core
+[ 85%] Building CXX object CMakeFiles/openbooks_tui.dir/tui/main.cpp.obj
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:54:33: error: 20 is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+   54 |              size(WIDTH, EQUAL, 20) | bgcolor(kBgSlate) |
+      |                                 ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:81:14: error: use of undeclared identifier 'clear_pixel' [clang-diagnostic-error]
+   81 |              clear_pixel; // NOLINT(readability-magic-numbers)
+      |              ^~~~~~~~~~~
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:190:14: error: 40 is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  190 |             (40 /
+      |              ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:195:13: error: 15 is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  195 |             15 -
+      |             ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:204:14: error: 40 is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  204 |             (40 /
+      |              ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:209:13: error: 15 is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  209 |             15 -
+      |             ^
+96720 warnings and 1 error generated.
+Error while processing C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp.
+Suppressed 96755 warnings (96715 in non-user code, 40 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+5 warnings treated as errors
+NMAKE : fatal error U1077: '"C:\Program Files\CMake\bin\cmake.exe" -E cmake_cl_compile_depends --dep-file=CMakeFiles\openbooks_tui.dir\tui\main.cpp.obj.d --working-dir=C:\Users\Admin\Projects\OpenBooks\OpenBooks\build --filter-prefix="Note: including file: " -- "C:\Program Files\CMake\bin\cmake.exe" -E __run_co_compile --tidy="C:/Program Files/LLVM/bin/clang-tidy.exe;-checks=-*,readability-*,bugprone-*,modernize-*,performance-*;--warnings-as-errors=*;--extra-arg-before=--driver-mode=cl" --source=C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp -- C:\PROGRA~2\MICROS~2\18\BUILDT~1\VC\Tools\MSVC\1450~1.357\bin\Hostx64\x64\cl.exe @C:\Users\Admin\AppData\Local\Temp\nmFD97.tmp' : return code '0x1'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64\nmake.exe" -s -f CMakeFiles\openbooks_tui.dir\build.make /nologo -SL                 CMakeFiles\openbooks_tui.dir\build' : return code '0x2'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64\nmake.exe" -s -f CMakeFiles\Makefile2 /nologo -SL                 CMakeFiles\openbooks_tui.dir\all' : return code '0x2'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64\nmake.exe" -s -f CMakeFiles\Makefile2 /nologo -LS                 openbooks_tui' : return code '0x2'
+Stop.

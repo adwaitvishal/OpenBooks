@@ -1,0 +1,16 @@
+[ 14%] Building CXX object CMakeFiles/core.dir/core/AccountingEngine.cpp.obj
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\core\AccountingEngine.cpp:98:46: error: 7 is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+   98 |     std::string month = entry.date.substr(0, 7); // "YYYY-MM"
+      |                                              ^
+70364 warnings generated.
+Suppressed 70363 warnings (70363 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+1 warning treated as error
+NMAKE : fatal error U1077: '"C:\Program Files\CMake\bin\cmake.exe" -E cmake_cl_compile_depends --dep-file=CMakeFiles\core.dir\core\AccountingEngine.cpp.obj.d --working-dir=C:\Users\Admin\Projects\OpenBooks\OpenBooks\build --filter-prefix="Note: including file: " -- "C:\Program Files\CMake\bin\cmake.exe" -E __run_co_compile --tidy="C:/Program Files/LLVM/bin/clang-tidy.exe;-checks=-*,readability-*,bugprone-*,modernize-*,performance-*;--warnings-as-errors=*;--extra-arg-before=--driver-mode=cl" --source=C:\Users\Admin\Projects\OpenBooks\OpenBooks\core\AccountingEngine.cpp -- C:\PROGRA~2\MICROS~2\18\BUILDT~1\VC\Tools\MSVC\1450~1.357\bin\Hostx64\x64\cl.exe @C:\Users\Admin\AppData\Local\Temp\nm7C6F.tmp' : return code '0x1'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64\nmake.exe" -s -f CMakeFiles\core.dir\build.make /nologo -SL                 CMakeFiles\core.dir\build' : return code '0x2'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64\nmake.exe" -s -f CMakeFiles\Makefile2 /nologo -SL                 CMakeFiles\openbooks_tui.dir\all' : return code '0x2'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64\nmake.exe" -s -f CMakeFiles\Makefile2 /nologo -LS                 openbooks_tui' : return code '0x2'
+Stop.

@@ -1,0 +1,2 @@
+#pragma code_page(65001)
+1 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "C:/Users/Admin/Projects/OpenBooks/OpenBooks/build/CMakeFiles/seeder_tool.dir/embed.manifest"

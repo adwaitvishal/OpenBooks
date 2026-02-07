@@ -1,0 +1,247 @@
+[ 14%] Building CXX object CMakeFiles/core.dir/core/Seeder.cpp.obj
+Seeder.cpp
+[ 28%] Linking CXX static library core.lib
+[ 71%] Built target core
+[ 85%] Building CXX object CMakeFiles/openbooks_tui.dir/tui/main.cpp.obj
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:30:8: error: function 'Run' has cognitive complexity of 32 (threshold 25) [readability-function-cognitive-complexity,-warnings-as-errors]
+   30 |   auto Run() -> void {
+      |        ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:41:20: note: nesting level increased to 1
+   41 |         " + New ", [&] { show_modal = true; },
+      |                    ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:45:27: note: nesting level increased to 1
+   45 |     auto render_pl_card = [&]() -> Element {
+      |                           ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:50:15: note: +2, including nesting penalty of 1, nesting level increased to 2
+   50 |               ? static_cast<float>(pl.total_expenses.cents()) /
+      |               ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:67:63: note: +2, including nesting penalty of 1, nesting level increased to 2
+   67 |                              color(pl.net_profit.cents() >= 0 ? kEmerald
+      |                                                               ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:72:34: note: nesting level increased to 1
+   72 |     auto render_expenses_donut = [&]() -> Element {
+      |                                  ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:76:7: note: +2, including nesting penalty of 1, nesting level increased to 2
+   76 |       for (int i = 0; i < 360; i += 10) { // NOLINT(readability-magic-numbers)
+      |       ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:87:7: note: +2, including nesting penalty of 1, nesting level increased to 2
+   87 |       for (const auto &cat : breakdown.categories | std::views::take(4)) {
+      |       ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:102:31: note: nesting level increased to 1
+  102 |     auto render_sales_graph = [&]() -> Element {
+      |                               ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:106:7: note: +2, including nesting penalty of 1, nesting level increased to 2
+  106 |       if (trend.points.size() > 1) {
+      |       ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:108:9: note: +3, including nesting penalty of 2, nesting level increased to 3
+  108 |         for (const auto &p : trend.points)
+      |         ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:111:9: note: +3, including nesting penalty of 2, nesting level increased to 3
+  111 |         for (size_t i = 0; i < trend.points.size() - 1; ++i) {
+      |         ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:114:30: note: +4, including nesting penalty of 3, nesting level increased to 4
+  114 |                              ? trend.points.size()
+      |                              ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:121:36: note: +4, including nesting penalty of 3, nesting level increased to 4
+  121 |                                    ? trend.points.size()
+      |                                    ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:141:29: note: nesting level increased to 1
+  141 |     auto sidebar = Renderer([&] {
+      |                             ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:152:36: note: nesting level increased to 1
+  152 |     auto main_dashboard = Renderer([&] {
+      |                                    ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:161:32: note: nesting level increased to 1
+  161 |     auto status_bar = Renderer([&] {
+      |                                ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:170:48: note: nesting level increased to 1
+  170 |     auto modal_renderer = Renderer(modal_menu, [&] {
+      |                                                ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:180:55: note: nesting level increased to 1
+  180 |     auto combined_renderer = Renderer(main_container, [&] {
+      |                                                       ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:183:7: note: +2, including nesting penalty of 1, nesting level increased to 2
+  183 |       if (show_modal) {
+      |       ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:190:52: note: nesting level increased to 1
+  190 |     auto app_logic = CatchEvent(combined_renderer, [&](Event event) -> bool {
+      |                                                    ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:191:7: note: +2, including nesting penalty of 1, nesting level increased to 2
+  191 |       if (event == Event::Character('q') || event == Event::Escape) {
+      |       ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:191:42: note: +1
+  191 |       if (event == Event::Character('q') || event == Event::Escape) {
+      |                                          ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:192:9: note: +3, including nesting penalty of 2, nesting level increased to 3
+  192 |         if (show_modal) {
+      |         ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:41:20: error: use a trailing return type for this lambda [modernize-use-trailing-return-type,-warnings-as-errors]
+   41 |         " + New ", [&] { show_modal = true; },
+      |                    ^
+      |                        -> void
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:46:12: error: variable name 'pl' is too short, expected at least 3 characters [readability-identifier-length,-warnings-as-errors]
+   46 |       auto pl = engine_.generateProfitLoss();
+      |            ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:47:28: error: floating point literal has suffix 'f', which is not uppercase [readability-uppercase-literal-suffix,-warnings-as-errors]
+   47 |       float income_ratio = 1.0f;
+      |                            ^  ~
+      |                               F
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:52:17: error: floating point literal has suffix 'f', which is not uppercase [readability-uppercase-literal-suffix,-warnings-as-errors]
+   52 |               : 1.0f;
+      |                 ^  ~
+      |                    F
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:77:45: error: prefer 'std::numbers::pi_v<float>' to this literal, differs by '2.54e-06' [modernize-use-std-numbers,-warnings-as-errors]
+   13 |         float rad = static_cast<float>(i) * 3.14159f /
+      |                                             ^~~~~~~~
+      |                                             std::numbers::pi_v<float>
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:77:45: error: 3.14159f is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:77:45: error: floating point literal has suffix 'f', which is not uppercase [readability-uppercase-literal-suffix,-warnings-as-errors]
+note: this fix will not be applied because it overlaps with another fix
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:78:21: error: floating point literal has suffix 'f', which is not uppercase [readability-uppercase-literal-suffix,-warnings-as-errors]
+   78 |                     180.0f; // NOLINT(readability-magic-numbers)
+      |                     ^    ~
+      |                          F
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:79:13: error: variable name 'x' is too short, expected at least 3 characters [readability-identifier-length,-warnings-as-errors]
+   79 |         int x = static_cast<int>(
+      |             ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:80:18: error: '*' has higher precedence than '+'; add parentheses to explicitly specify the order of operations [readability-math-missing-parentheses,-warnings-as-errors]
+   80 |             10 + 7 * cos(rad)); // NOLINT(readability-magic-numbers)
+      |                  ^~~~~~~~~~~~~
+      |                  (           )
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:81:13: error: variable name 'y' is too short, expected at least 3 characters [readability-identifier-length,-warnings-as-errors]
+   81 |         int y = static_cast<int>(
+      |             ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:82:18: error: '*' has higher precedence than '+'; add parentheses to explicitly specify the order of operations [readability-math-missing-parentheses,-warnings-as-errors]
+   82 |             10 + 7 * sin(rad)); // NOLINT(readability-magic-numbers)
+      |                  ^~~~~~~~~~~~~
+      |                  (           )
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:90:64: error: 100 is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+   90 |                   text(std::format("{:.0f}%", cat.percentage * 100))}));
+      |                                                                ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:95:26: error: type 'Canvas' does not provide a call operator [clang-diagnostic-error]
+   95 |                    hbox({canvas(std::move(canvas)) | color(kEmerald) |
+      |                          ^~~~~~
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:108:26: error: variable name 'p' is too short, expected at least 3 characters [readability-identifier-length,-warnings-as-errors]
+  108 |         for (const auto &p : trend.points)
+      |                          ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:108:43: error: statement should be inside braces [readability-braces-around-statements,-warnings-as-errors]
+  108 |         for (const auto &p : trend.points)
+      |                                           ^
+      |                                            {
+  109 |           max_val = std::max(max_val, p.amount.cents());
+      |                                                         
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:112:15: error: variable name 'x1' is too short, expected at least 3 characters [readability-identifier-length,-warnings-as-errors]
+  112 |           int x1 = static_cast<int>(
+      |               ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:113:20: error: 40 is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  113 |               i * (40 / (trend.points.size() > 0
+      |                    ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:113:26: error: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty,-warnings-as-errors]
+  113 |               i * (40 / (trend.points.size() > 0
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~
+      |                          !trend.points.empty()
+C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Tools\MSVC\14.50.35717\include\vector:1908:47: note: method 'vector'::empty() defined here
+ 1908 |     _NODISCARD_EMPTY_MEMBER _CONSTEXPR20 bool empty() const noexcept {
+      |                                               ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:116:15: error: variable name 'y1' is too short, expected at least 3 characters [readability-identifier-length,-warnings-as-errors]
+  116 |           int y1 = 15 - static_cast<int>(
+      |               ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:116:20: error: 15 is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  116 |           int y1 = 15 - static_cast<int>(
+      |                    ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:118:29: error: narrowing conversion from 'int64_t' (aka 'long long') to 'float' [bugprone-narrowing-conversions,-warnings-as-errors]
+  118 |                             max_val * 12); // NOLINT(readability-magic-numbers)
+      |                             ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:119:15: error: variable name 'x2' is too short, expected at least 3 characters [readability-identifier-length,-warnings-as-errors]
+  119 |           int x2 = static_cast<int>(
+      |               ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:120:26: error: 40 is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  120 |               (i + 1) * (40 / (trend.points.size() > 0
+      |                          ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:120:32: error: the 'empty' method should be used to check for emptiness instead of 'size' [readability-container-size-empty,-warnings-as-errors]
+  120 |               (i + 1) * (40 / (trend.points.size() > 0
+      |                                ^~~~~~~~~~~~~~~~~~~~~~~
+      |                                !trend.points.empty()
+C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Tools\MSVC\14.50.35717\include\vector:1908:47: note: method 'vector'::empty() defined here
+ 1908 |     _NODISCARD_EMPTY_MEMBER _CONSTEXPR20 bool empty() const noexcept {
+      |                                               ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:123:15: error: variable name 'y2' is too short, expected at least 3 characters [readability-identifier-length,-warnings-as-errors]
+  123 |           int y2 =
+      |               ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:124:15: error: 15 is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  124 |               15 - static_cast<int>(
+      |               ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:126:24: error: narrowing conversion from 'int64_t' (aka 'long long') to 'float' [bugprone-narrowing-conversions,-warnings-as-errors]
+  126 |                        max_val * 12); // NOLINT(readability-magic-numbers)
+      |                        ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:133:20: error: type 'Canvas' does not provide a call operator [clang-diagnostic-error]
+  133 |                    canvas(std::move(canvas)) | color(kNeonBlue) | flex,
+      |                    ^~~~~~
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:141:29: error: use a trailing return type for this lambda [modernize-use-trailing-return-type,-warnings-as-errors]
+  141 |     auto sidebar = Renderer([&] {
+      |                             ^
+      |                                 -> Element
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:148:33: error: 20 is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  148 |              size(WIDTH, EQUAL, 20) | bgcolor(kBgSlate) |
+      |                                 ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:152:36: error: use a trailing return type for this lambda [modernize-use-trailing-return-type,-warnings-as-errors]
+  152 |     auto main_dashboard = Renderer([&] {
+      |                                    ^
+      |                                        -> Element
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:161:32: error: use a trailing return type for this lambda [modernize-use-trailing-return-type,-warnings-as-errors]
+  161 |     auto status_bar = Renderer([&] {
+      |                                ^
+      |                                    -> Element
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:170:27: error: no matching function for call to 'Renderer' [clang-diagnostic-error]
+  170 |     auto modal_renderer = Renderer(modal_menu, [&] {
+      |                           ^~~~~~~~
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\build\vcpkg_installed\x64-windows\include\ftxui/component/component.hpp:107:11: note: candidate function not viable: no known conversion from '(lambda at C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:170:48)' to 'std::function<Element ()>' (aka 'function<shared_ptr<Node> ()>') for 2nd argument
+  107 | Component Renderer(Component child, std::function<Element()>);
+      |           ^                         ~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\build\vcpkg_installed\x64-windows\include\ftxui/component/component.hpp:108:11: note: candidate function not viable: requires 1 argument, but 2 were provided
+  108 | Component Renderer(std::function<Element()>);
+      |           ^        ~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\build\vcpkg_installed\x64-windows\include\ftxui/component/component.hpp:109:11: note: candidate function not viable: requires 1 argument, but 2 were provided
+  109 | Component Renderer(std::function<Element(bool /* focused */)>);
+      |           ^        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\build\vcpkg_installed\x64-windows\include\ftxui/component/component.hpp:110:20: note: candidate function not viable: requires 1 argument, but 2 were provided
+  110 | ComponentDecorator Renderer(ElementDecorator);
+      |                    ^        ~~~~~~~~~~~~~~~~
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:170:48: error: use a trailing return type for this lambda [modernize-use-trailing-return-type,-warnings-as-errors]
+  170 |     auto modal_renderer = Renderer(modal_menu, [&] {
+      |                                                ^
+      |                                                    -> void
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:175:14: error: use of undeclared identifier 'clear_pixel' [clang-diagnostic-error]
+  175 |              clear_pixel; // NOLINT(readability-magic-numbers)
+      |              ^~~~~~~~~~~
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:180:55: error: use a trailing return type for this lambda [modernize-use-trailing-return-type,-warnings-as-errors]
+  180 |     auto combined_renderer = Renderer(main_container, [&] {
+      |                                                       ^
+      |                                                           -> Element
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:190:62: error: the parameter 'event' is copied for each invocation but only used as a const reference; consider making it a const reference [performance-unnecessary-value-param,-warnings-as-errors]
+  190 |     auto app_logic = CatchEvent(combined_renderer, [&](Event event) -> bool {
+      |                                                              ^
+      |                                                        const  &
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:217:5: error: unknown type name 'Seeder' [clang-diagnostic-error]
+  217 |     Seeder seeder(repo);
+      |     ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp:217:5: error: use of undeclared identifier 'Seeder'; did you mean 'Sender'? [clang-diagnostic-error]
+  217 |     Seeder seeder(repo);
+      |     ^~~~~~
+      |     Sender
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\build\vcpkg_installed\x64-windows\include\ftxui/component/receiver.hpp:45:19: note: 'Sender' declared here
+   45 | template<class T> using Sender = std::unique_ptr<SenderImpl<T>>;
+      |                   ^
+96553 warnings and 6 errors generated.
+Error while processing C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp.
+Suppressed 96552 warnings (96517 in non-user code, 35 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+35 warnings treated as errors
+NMAKE : fatal error U1077: '"C:\Program Files\CMake\bin\cmake.exe" -E cmake_cl_compile_depends --dep-file=CMakeFiles\openbooks_tui.dir\tui\main.cpp.obj.d --working-dir=C:\Users\Admin\Projects\OpenBooks\OpenBooks\build --filter-prefix="Note: including file: " -- "C:\Program Files\CMake\bin\cmake.exe" -E __run_co_compile --tidy="C:/Program Files/LLVM/bin/clang-tidy.exe;-checks=-*,readability-*,bugprone-*,modernize-*,performance-*;--warnings-as-errors=*;--extra-arg-before=--driver-mode=cl" --source=C:\Users\Admin\Projects\OpenBooks\OpenBooks\tui\main.cpp -- C:\PROGRA~2\MICROS~2\18\BUILDT~1\VC\Tools\MSVC\1450~1.357\bin\Hostx64\x64\cl.exe @C:\Users\Admin\AppData\Local\Temp\nm1F42.tmp' : return code '0x1'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64\nmake.exe" -s -f CMakeFiles\openbooks_tui.dir\build.make /nologo -SL                 CMakeFiles\openbooks_tui.dir\build' : return code '0x2'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64\nmake.exe" -s -f CMakeFiles\Makefile2 /nologo -SL                 CMakeFiles\openbooks_tui.dir\all' : return code '0x2'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64\nmake.exe" -s -f CMakeFiles\Makefile2 /nologo -LS                 openbooks_tui' : return code '0x2'
+Stop.

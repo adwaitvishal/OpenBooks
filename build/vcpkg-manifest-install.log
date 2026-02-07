@@ -1,0 +1,160 @@
+Detecting compiler hash for triplet x64-windows...
+Compiler found: C:/Program Files (x86)/Microsoft Visual Studio/18/BuildTools/VC/Tools/MSVC/14.50.35717/bin/Hostx64/x64/cl.exe
+The following packages will be rebuilt:
+    ftxui:x64-windows@6.1.9
+    gtest:x64-windows@1.17.0#2
+    sqlite3[core,json1]:x64-windows@3.51.2
+  * vcpkg-cmake:x64-windows@2024-04-23
+  * vcpkg-cmake-config:x64-windows@2024-05-23
+Additional packages (*) will be modified to complete this operation.
+Restored 0 package(s) from C:\Users\Admin\AppData\Local\vcpkg\archives in 88.7 us. Use --debug to see more details.
+Removing 1/10 sqlite3:x64-windows
+Elapsed time to handle sqlite3:x64-windows: 5.02 ms
+Removing 2/10 gtest:x64-windows
+Elapsed time to handle gtest:x64-windows: 15.1 ms
+Removing 3/10 ftxui:x64-windows
+Elapsed time to handle ftxui:x64-windows: 17.3 ms
+Removing 4/10 vcpkg-cmake:x64-windows
+Elapsed time to handle vcpkg-cmake:x64-windows: 1.68 ms
+Removing 5/10 vcpkg-cmake-config:x64-windows
+Elapsed time to handle vcpkg-cmake-config:x64-windows: 1.46 ms
+Installing 6/10 vcpkg-cmake-config:x64-windows@2024-05-23...
+Building vcpkg-cmake-config:x64-windows@2024-05-23...
+-- Installing: C:/Users/Admin/vcpkg/packages/vcpkg-cmake-config_x64-windows/share/vcpkg-cmake-config/vcpkg_cmake_config_fixup.cmake
+-- Installing: C:/Users/Admin/vcpkg/packages/vcpkg-cmake-config_x64-windows/share/vcpkg-cmake-config/vcpkg-port-config.cmake
+-- Installing: C:/Users/Admin/vcpkg/packages/vcpkg-cmake-config_x64-windows/share/vcpkg-cmake-config/copyright
+-- Skipping post-build validation due to VCPKG_POLICY_EMPTY_PACKAGE
+Starting submission of vcpkg-cmake-config:x64-windows@2024-05-23 to 1 binary cache(s) in the background
+Elapsed time to handle vcpkg-cmake-config:x64-windows: 41.2 ms
+vcpkg-cmake-config:x64-windows package ABI: 20d425d5db27a6658727e657f75a3704f9fad176e6f4ac0babb75713f67a7b44
+Installing 7/10 vcpkg-cmake:x64-windows@2024-04-23...
+Building vcpkg-cmake:x64-windows@2024-04-23...
+-- Installing: C:/Users/Admin/vcpkg/packages/vcpkg-cmake_x64-windows/share/vcpkg-cmake/vcpkg_cmake_configure.cmake
+-- Installing: C:/Users/Admin/vcpkg/packages/vcpkg-cmake_x64-windows/share/vcpkg-cmake/vcpkg_cmake_build.cmake
+-- Installing: C:/Users/Admin/vcpkg/packages/vcpkg-cmake_x64-windows/share/vcpkg-cmake/vcpkg_cmake_install.cmake
+-- Installing: C:/Users/Admin/vcpkg/packages/vcpkg-cmake_x64-windows/share/vcpkg-cmake/vcpkg-port-config.cmake
+-- Installing: C:/Users/Admin/vcpkg/packages/vcpkg-cmake_x64-windows/share/vcpkg-cmake/copyright
+-- Performing post-build validation
+Starting submission of vcpkg-cmake:x64-windows@2024-04-23 to 1 binary cache(s) in the background
+Elapsed time to handle vcpkg-cmake:x64-windows: 40.8 ms
+vcpkg-cmake:x64-windows package ABI: 495c3a665c6d9993fa0d6d494088ba67fbc9c245f9c7dda69fa8db5da20a325f
+Completed submission of vcpkg-cmake-config:x64-windows@2024-05-23 to 1 binary cache(s) in 20.8 ms
+Installing 8/10 ftxui:x64-windows@6.1.9...
+Building ftxui:x64-windows@6.1.9...
+-- Note: ftxui only supports static library linkage. Building static library.
+-- Using cached ArthurSonzogni-FTXUI-v6.1.9.tar.gz
+-- Cleaning sources at C:/Users/Admin/vcpkg/buildtrees/ftxui/src/v6.1.9-83e4081d5e.clean. Use --editable to skip cleaning for the packages you specify.
+-- Extracting source C:/Users/Admin/vcpkg/downloads/ArthurSonzogni-FTXUI-v6.1.9.tar.gz
+-- Using source at C:/Users/Admin/vcpkg/buildtrees/ftxui/src/v6.1.9-83e4081d5e.clean
+-- Configuring x64-windows
+-- Building x64-windows-dbg
+-- Building x64-windows-rel
+-- Fixing pkgconfig file: C:/Users/Admin/vcpkg/packages/ftxui_x64-windows/lib/pkgconfig/ftxui.pc
+-- Using cached msys2-mingw-w64-x86_64-pkgconf-1~2.5.1-1-any.pkg.tar.zst
+-- Using cached msys2-msys2-runtime-3.6.5-1-x86_64.pkg.tar.zst
+-- Using msys root at C:/Users/Admin/vcpkg/downloads/tools/msys2/3e71d1f8e22ab23f
+-- Fixing pkgconfig file: C:/Users/Admin/vcpkg/packages/ftxui_x64-windows/debug/lib/pkgconfig/ftxui.pc
+-- Installing: C:/Users/Admin/vcpkg/packages/ftxui_x64-windows/share/ftxui/copyright
+-- Performing post-build validation
+Starting submission of ftxui:x64-windows@6.1.9 to 1 binary cache(s) in the background
+Elapsed time to handle ftxui:x64-windows: 8.1 s
+ftxui:x64-windows package ABI: 3f35b5bc85db9cc5d14936935c6095350383ece137596cb03677c958f2772465
+Completed submission of vcpkg-cmake:x64-windows@2024-04-23 to 1 binary cache(s) in 23.2 ms
+Installing 9/10 gtest:x64-windows@1.17.0#2...
+Building gtest:x64-windows@1.17.0#2...
+-- Using cached google-googletest-v1.17.0.tar.gz
+-- Cleaning sources at C:/Users/Admin/vcpkg/buildtrees/gtest/src/v1.17.0-0c449efaff.clean. Use --editable to skip cleaning for the packages you specify.
+-- Extracting source C:/Users/Admin/vcpkg/downloads/google-googletest-v1.17.0.tar.gz
+-- Applying patch 001-fix-UWP-death-test.patch
+-- Applying patch clang-tidy-no-lint.patch
+-- Applying patch fix-main-lib-path.patch
+-- Using source at C:/Users/Admin/vcpkg/buildtrees/gtest/src/v1.17.0-0c449efaff.clean
+-- Configuring x64-windows
+-- Building x64-windows-dbg
+-- Building x64-windows-rel
+-- Installing: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/src/gtest.cc
+-- Installing: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/src/gtest_main.cc
+-- Installing: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/src/gtest-all.cc
+-- Installing: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/src/gtest-assertion-result.cc
+-- Installing: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/src/gtest-death-test.cc
+-- Installing: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/src/gtest-filepath.cc
+-- Installing: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/src/gtest-internal-inl.h
+-- Installing: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/src/gtest-matchers.cc
+-- Installing: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/src/gtest-port.cc
+-- Installing: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/src/gtest-printers.cc
+-- Installing: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/src/gtest-test-part.cc
+-- Installing: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/src/gtest-typed-test.cc
+-- Fixing pkgconfig file: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/lib/pkgconfig/gmock.pc
+-- Fixing pkgconfig file: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/lib/pkgconfig/gmock_main.pc
+-- Fixing pkgconfig file: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/lib/pkgconfig/gtest.pc
+-- Fixing pkgconfig file: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/lib/pkgconfig/gtest_main.pc
+-- Using cached msys2-mingw-w64-x86_64-pkgconf-1~2.5.1-1-any.pkg.tar.zst
+-- Using cached msys2-msys2-runtime-3.6.5-1-x86_64.pkg.tar.zst
+-- Using msys root at C:/Users/Admin/vcpkg/downloads/tools/msys2/3e71d1f8e22ab23f
+-- Fixing pkgconfig file: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/debug/lib/pkgconfig/gmock.pc
+-- Fixing pkgconfig file: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/debug/lib/pkgconfig/gmock_main.pc
+-- Fixing pkgconfig file: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/debug/lib/pkgconfig/gtest.pc
+-- Fixing pkgconfig file: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/debug/lib/pkgconfig/gtest_main.pc
+-- Installing: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/share/gtest/copyright
+-- Installing: C:/Users/Admin/vcpkg/packages/gtest_x64-windows/share/gtest/usage
+-- Performing post-build validation
+Starting submission of gtest:x64-windows@1.17.0#2 to 1 binary cache(s) in the background
+Elapsed time to handle gtest:x64-windows: 7.2 s
+gtest:x64-windows package ABI: 8e3818f88f0015b24f103b89296160ba65605619553e772c43c8ebf5e6a0b0a7
+Completed submission of ftxui:x64-windows@6.1.9 to 1 binary cache(s) in 2.5 s
+Installing 10/10 sqlite3[core,json1]:x64-windows@3.51.2...
+Building sqlite3[core,json1]:x64-windows@3.51.2...
+-- Using cached sqlite-autoconf-3510200.tar.gz
+-- Cleaning sources at C:/Users/Admin/vcpkg/buildtrees/sqlite3/src/nf-3510200-ccd32d7cbc.clean. Use --editable to skip cleaning for the packages you specify.
+-- Extracting source C:/Users/Admin/vcpkg/downloads/sqlite-autoconf-3510200.tar.gz
+-- Applying patch fix-arm-uwp.patch
+-- Applying patch add-config-include.patch
+-- Using source at C:/Users/Admin/vcpkg/buildtrees/sqlite3/src/nf-3510200-ccd32d7cbc.clean
+-- Configuring x64-windows
+-- Building x64-windows-dbg
+-- Building x64-windows-rel
+-- Fixing pkgconfig file: C:/Users/Admin/vcpkg/packages/sqlite3_x64-windows/lib/pkgconfig/sqlite3.pc
+-- Using cached msys2-mingw-w64-x86_64-pkgconf-1~2.5.1-1-any.pkg.tar.zst
+-- Using cached msys2-msys2-runtime-3.6.5-1-x86_64.pkg.tar.zst
+-- Using msys root at C:/Users/Admin/vcpkg/downloads/tools/msys2/3e71d1f8e22ab23f
+-- Fixing pkgconfig file: C:/Users/Admin/vcpkg/packages/sqlite3_x64-windows/debug/lib/pkgconfig/sqlite3.pc
+-- Installing: C:/Users/Admin/vcpkg/packages/sqlite3_x64-windows/share/sqlite3/usage
+-- Performing post-build validation
+Starting submission of sqlite3[core,json1]:x64-windows@3.51.2 to 1 binary cache(s) in the background
+Elapsed time to handle sqlite3:x64-windows: 8.2 s
+sqlite3:x64-windows package ABI: ee9dffc94ec9c6024acf66daf6eaa085a0af68f6f1d877fdaf0ea4bf3ee536d8
+Installed contents are licensed to you by owners. Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+Packages installed in this vcpkg installation declare the following licenses:
+BSD-3-Clause
+MIT
+blessing
+ftxui provides CMake targets:
+
+  # this is heuristically generated, and may not be correct
+  find_package(ftxui CONFIG REQUIRED)
+  target_link_libraries(main PRIVATE ftxui::dom ftxui::screen ftxui::component)
+
+ftxui provides pkg-config modules:
+
+  # C++ Functional Terminal User Interface.
+  ftxui
+
+The package gtest is compatible with built-in CMake targets:
+
+    enable_testing()
+    
+    find_package(GTest CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE GTest::gtest GTest::gtest_main GTest::gmock GTest::gmock_main)
+    
+    add_test(AllTestsInMain main)
+
+sqlite3 provides pkgconfig bindings.
+sqlite3 provides CMake targets:
+
+    find_package(unofficial-sqlite3 CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE unofficial::sqlite3::sqlite3)
+
+Completed submission of gtest:x64-windows@1.17.0#2 to 1 binary cache(s) in 732 ms
+Waiting for 1 remaining binary cache submissions...
+Completed submission of sqlite3[core,json1]:x64-windows@3.51.2 to 1 binary cache(s) in 297 ms (1/1)
+All requested installations completed successfully in: 24 s

@@ -1,0 +1,30 @@
+Start testing: Feb 07 16:34 India Standard Time
+----------------------------------------------------------
+1/1 Testing: accounting_tests
+1/1 Test: accounting_tests
+Command: "C:/Users/Admin/Projects/OpenBooks/OpenBooks/build/accounting_tests.exe"
+Directory: C:/Users/Admin/Projects/OpenBooks/OpenBooks/build
+"accounting_tests" start time: Feb 07 16:34 India Standard Time
+Output:
+----------------------------------------------------------
+[==========] Running 2 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 2 tests from AccountingTests
+[ RUN      ] AccountingTests.MoneyOperations
+[       OK ] AccountingTests.MoneyOperations (0 ms)
+[ RUN      ] AccountingTests.EngineReportLogic
+[       OK ] AccountingTests.EngineReportLogic (42 ms)
+[----------] 2 tests from AccountingTests (42 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 1 test suite ran. (43 ms total)
+[  PASSED  ] 2 tests.
+<end of output>
+Test time =   1.53 sec
+----------------------------------------------------------
+Test Passed.
+"accounting_tests" end time: Feb 07 16:34 India Standard Time
+"accounting_tests" time elapsed: 00:00:01
+----------------------------------------------------------
+
+End testing: Feb 07 16:34 India Standard Time

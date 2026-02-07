@@ -1,0 +1,63 @@
+[ 14%] Building CXX object CMakeFiles/core.dir/core/AccountingEngine.cpp.obj
+AccountingEngine.cpp
+[ 28%] Building CXX object CMakeFiles/core.dir/core/Seeder.cpp.obj
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\core\Seeder.cpp:165:56: error: 300000LL is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  165 |         .lines = {JournalEntryLine::Debit("101", Money(300000LL)),
+      |                                                        ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\core\Seeder.cpp:166:57: error: 300000LL is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  166 |                   JournalEntryLine::Credit("401", Money(300000LL))}});
+      |                                                         ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\core\Seeder.cpp:170:56: error: 20000LL is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  170 |         .lines = {JournalEntryLine::Debit("503", Money(20000LL)),
+      |                                                        ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\core\Seeder.cpp:171:57: error: 20000LL is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  171 |                   JournalEntryLine::Credit("101", Money(20000LL))}});
+      |                                                         ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\core\Seeder.cpp:177:56: error: 450000LL is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  177 |         .lines = {JournalEntryLine::Debit("101", Money(450000LL)),
+      |                                                        ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\core\Seeder.cpp:178:57: error: 450000LL is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  178 |                   JournalEntryLine::Credit("402", Money(450000LL))}});
+      |                                                         ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\core\Seeder.cpp:182:56: error: 80000LL is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  182 |         .lines = {JournalEntryLine::Debit("503", Money(80000LL)),
+      |                                                        ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\core\Seeder.cpp:183:57: error: 80000LL is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  183 |                   JournalEntryLine::Credit("201", Money(80000LL))}});
+      |                                                         ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\core\Seeder.cpp:189:56: error: 600000LL is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  189 |         .lines = {JournalEntryLine::Debit("101", Money(600000LL)),
+      |                                                        ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\core\Seeder.cpp:190:57: error: 600000LL is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  190 |                   JournalEntryLine::Credit("401", Money(600000LL))}});
+      |                                                         ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\core\Seeder.cpp:194:56: error: 30000LL is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  194 |         .lines = {JournalEntryLine::Debit("502", Money(30000LL)),
+      |                                                        ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\core\Seeder.cpp:195:57: error: 30000LL is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  195 |                   JournalEntryLine::Credit("101", Money(30000LL))}});
+      |                                                         ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\core\Seeder.cpp:201:56: error: 800000LL is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  201 |         .lines = {JournalEntryLine::Debit("101", Money(800000LL)),
+      |                                                        ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\core\Seeder.cpp:202:57: error: 800000LL is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  202 |                   JournalEntryLine::Credit("402", Money(800000LL))}});
+      |                                                         ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\core\Seeder.cpp:206:56: error: 25000LL is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  206 |         .lines = {JournalEntryLine::Debit("504", Money(25000LL)),
+      |                                                        ^
+C:\Users\Admin\Projects\OpenBooks\OpenBooks\core\Seeder.cpp:207:57: error: 25000LL is a magic number; consider replacing it with a named constant [readability-magic-numbers,-warnings-as-errors]
+  207 |                   JournalEntryLine::Credit("101", Money(25000LL))}});
+      |                                                         ^
+68097 warnings generated.
+Suppressed 68113 warnings (68033 in non-user code, 80 NOLINT).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+16 warnings treated as errors
+NMAKE : fatal error U1077: '"C:\Program Files\CMake\bin\cmake.exe" -E cmake_cl_compile_depends --dep-file=CMakeFiles\core.dir\core\Seeder.cpp.obj.d --working-dir=C:\Users\Admin\Projects\OpenBooks\OpenBooks\build --filter-prefix="Note: including file: " -- "C:\Program Files\CMake\bin\cmake.exe" -E __run_co_compile --tidy="C:/Program Files/LLVM/bin/clang-tidy.exe;-checks=-*,readability-*,bugprone-*,modernize-*,performance-*;--warnings-as-errors=*;--extra-arg-before=--driver-mode=cl" --source=C:\Users\Admin\Projects\OpenBooks\OpenBooks\core\Seeder.cpp -- C:\PROGRA~2\MICROS~2\18\BUILDT~1\VC\Tools\MSVC\1450~1.357\bin\Hostx64\x64\cl.exe @C:\Users\Admin\AppData\Local\Temp\nm6375.tmp' : return code '0x1'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64\nmake.exe" -s -f CMakeFiles\core.dir\build.make /nologo -SL                 CMakeFiles\core.dir\build' : return code '0x2'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64\nmake.exe" -s -f CMakeFiles\Makefile2 /nologo -SL                 CMakeFiles\openbooks_tui.dir\all' : return code '0x2'
+Stop.
+NMAKE : fatal error U1077: '"C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\VC\Tools\MSVC\14.50.35717\bin\HostX64\x64\nmake.exe" -s -f CMakeFiles\Makefile2 /nologo -LS                 openbooks_tui' : return code '0x2'
+Stop.

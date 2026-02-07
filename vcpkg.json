@@ -1,0 +1,9 @@
+{
+  "name": "openbooks",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "ftxui",
+    "gtest",
+    "sqlite3"
+  ]
+}
